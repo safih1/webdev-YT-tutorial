@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: flex;
+        width: max-content;
+        height: 500px;
+      }
+      .container {
+        animation: slider 10s infinite linear;
+      }
+      @keyframes slider {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      img {
+        margin: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img src="slider1.webp" alt="" />
+      <img src="slider2.webp" alt="" />
+      <img src="slider3.webp" alt="" />
+      <img src="slider4.webp" alt="" />
+      <img src="slider1.webp" alt="" />
+      <img src="slider2.webp" alt="" />
+      <img src="slider3.webp" alt="" />
+      <img src="slider4.webp" alt="" />
+    </div>
+  </body>
+</html>

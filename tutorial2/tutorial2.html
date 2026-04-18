@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function checkNumber() {
+        let guessingNumber = 10;
+        let number = Number(document.getElementById("number").value);
+        if (guessingNumber === number) {
+          console.log("congrajulation you have won the game");
+        } else if (guessingNumber > number) {
+          console.log("the number you provided is smaller");
+        } else {
+          console.log("the number you provided is greater");
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <input type="number" id="number" />
+    <button onclick="checkNumber()">check</button>
+  </body>
+</html>
